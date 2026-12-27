@@ -1,0 +1,4 @@
+# only the finished game in docs/ goes to GitHub; sources, raw recordings and pictures stay on this computer
+/*
+!/docs/
+!/.gitignore
