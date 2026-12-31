@@ -32,5 +32,5 @@
   "Trapped in the Loop" = chase, "Conveyor-Belt Combat" = horde, "The Final Gear" = boss, "Spiraling Detunings" = spiral, "Glassy Drone" = call, "Cold Green Lit" = server,
   "The Untrustworthy Core" = core, "Human-Machine Alliance" = ally (not used yet), "Sunny Morning Relief" = good (good ending), "Polite Descent" = bad (bad ending), "Factory Hall March (1)" = march, "Factory Hall March" = awake,
   "Final Machine Assault" = master, "Final Machine Assault (1)" = loose, "Cooling Metal" = cooling, "Cooling Metal (1)" = embers, "Auditorium Unease" = hallcalm, "Marble Reflections" = lobbycalm, "The Concierge's Waltz" = hotel,
-  "Velvet Gloves and Iron Teeth" = chandelier, "The Weight of a Storm" = climb, "Thunderstorm Scale" = storm, "The Music Box Melody" = dawn, "Dangerous Groove" = pool),
-  cut to loops. The loop points are `LOOPS` in `src/audio.js`.
+  "Velvet Gloves and Iron Teeth" = chandelier, "The Weight of a Storm" = climb, "Thunderstorm Scale" = storm, "The Music Box Melody" = dawn, "Dangerous Groove" = pool, "Tiled Room Takedown" = party, "Hypnotic Combat Loop" = staff, "Icebreakers" = cutoff, "Vault Door Opens" = knows, "Tactical Lockdown" = guard, "One More Round" = round1, "One More Round1" = round2),
+  cut to loops with `tools/music_loop.py`. The loop points are `LOOPS` in `src/audio.js`.
