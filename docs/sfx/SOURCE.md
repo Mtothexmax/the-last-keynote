@@ -4,6 +4,7 @@
   Free Firearms SFX Library by Ben Jaszczak, CC0 (public domain),
   https://github.com/buddingmonkey/FreeFirearmsSFXLibrary. These are also the recordings in the RETROFLESHED Arsenal pack.
   Cut, compressed and layered for the game.
+- `ingram*`: the PPSh (`P_30P`) from the same CC0 library, cut and equalised with `tools/ingram_sound.py`. Kept at 96 kHz for the slow motion. `ingram_slow` (one gun) and `ingrams_slow` (two): the slow motion sound, made by `tools/ingram_fit.mjs` from the `.json` of the same name in `tools/`: all of it is computed (noise, and clicks of two short hits over a 3.4 kHz tone, with a light phaser), no recordings.
 - `ak*`: mixed for the game from `pistol*`, `smg*` and `robotgun*` above.
 - `ricochet*`, `whizz` and the low layer in `striker*`: Firearms & Guns SFX Lite by VD Sounds,
   https://vdsounds.itch.io/firearms-guns-sfx-lite. Free to use inside a finished game, no credit needed.
